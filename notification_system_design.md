@@ -13,3 +13,6 @@ The system becomes slow because notifications are fetched from the database ever
 # Stage 5
 
 The current notification process is slow because notifications are sent one by one to all students. If any failure happens, some users may not receive notifications. A better solution is using a queue-based system where notifications are stored in a queue and processed in batches. This improves speed, reduces server load, and makes the system more reliable for large numbers of users.
+# Stage 6
+
+In this stage, notifications are displayed based on priority so that important updates appear first. Priority can be decided using notification type and timestamp. For example, Placement and Result notifications can be given higher priority than normal Event notifications. After fetching notifications from the API, they are sorted based on priority and latest timestamp. This helps users quickly view important notifications and improves overall user experience.
