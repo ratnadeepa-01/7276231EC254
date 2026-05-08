@@ -7,3 +7,6 @@ For storing notification data, I would use MongoDB because notification data inc
 # Stage 3
 
 The given SQL query becomes slow because the notifications table contains millions of records. Also, using SELECT * fetches unnecessary data. To improve performance, indexes should be created on important columns like studentID, isRead, and createdAt. Only required columns should be fetched instead of all columns. The notificationType field is useful because it helps users filter notifications like results, events, or placement updates.
+# Stage 4
+
+The system becomes slow because notifications are fetched from the database every time the page loads. To improve performance, pagination can be used so only a small number of notifications are loaded at once. Caching can also reduce database load and improve speed. Lazy loading can be used to load notifications only when needed. Database indexing also helps improve query speed.
