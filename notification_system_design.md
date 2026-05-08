@@ -10,3 +10,6 @@ The given SQL query becomes slow because the notifications table contains millio
 # Stage 4
 
 The system becomes slow because notifications are fetched from the database every time the page loads. To improve performance, pagination can be used so only a small number of notifications are loaded at once. Caching can also reduce database load and improve speed. Lazy loading can be used to load notifications only when needed. Database indexing also helps improve query speed.
+# Stage 5
+
+The current notification process is slow because notifications are sent one by one to all students. If any failure happens, some users may not receive notifications. A better solution is using a queue-based system where notifications are stored in a queue and processed in batches. This improves speed, reduces server load, and makes the system more reliable for large numbers of users.
